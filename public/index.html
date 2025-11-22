@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConectaTech Summit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo" onclick="navigate('home')">
+                Conecta<span class="text-gradient">Tech</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <!-- Links injected by JS -->
+            </div>
+        </div>
+    </nav>
+
+    <main id="app">
+        <!-- Views injected here -->
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ConectaTech Summit. O futuro da tecnologia começa aqui.</p>
+        </div>
+    </footer>
+
+    <div id="toast-container"></div>
+
+    <!-- Modal Template -->
+    <div id="eventModal" class="modal-overlay" onclick="closeModal(event)">
+        <div class="modal-content" id="modalBody">
+            <!-- Content injected by JS -->
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
